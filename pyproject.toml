@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-agent-toolkit"
+version = "0.1.0"
+description = "Zero-dependency Arabic text utilities for AI agents: library, CLI, and MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Xthzw2563th" }]
+keywords = ["arabic", "nlp", "mcp", "ai-agents", "rtl", "hijri", "transliteration"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+arabic-agent-toolkit = "arabic_agent_toolkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Xthzw2563th/arabic-agent-toolkit"
+Repository = "https://github.com/Xthzw2563th/arabic-agent-toolkit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
